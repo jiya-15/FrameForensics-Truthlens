@@ -10,7 +10,7 @@ An autonomous multi-agent AI system that verifies media and shows its evidence, 
 | **Team name** | Frame Forensics |
 | **Track** | Private & Verifiable AI |
 | **Team lead** | Jiya Bhosale ([@jiya-15](https://github.com/jiya-15)) |
-| **Team repository** | TO ADD |
+| **Team repository** | Frame Forensics |
 | **Ideathon presentation** | [View presentation](https://drive.google.com/file/d/1mMTQWn3fKCpgvRKAsyHGKWuCPy-g31fo/view) |
 
 | Member | GitHub handle |
